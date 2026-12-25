@@ -1,10 +1,10 @@
 cask "lidkeep" do
-  version "2.2.5"
-  sha256 "4b39454782fd0c9cfe4bbf8d25ef234f7b49fa7b5f597526d1e4b1df868b611b"
+  version "2.3.0"
+  sha256 "40c4293f241dfdaef1936fb0d99e42720f3c570a3784d7f78543fa466d2d9ea9"
 
   url "https://github.com/Hoodas101/lidkeep/releases/download/v#{version}/LidKeep-#{version}.dmg"
   name "LidKeep"
-  desc "Turn the display off without sleeping the Mac, and keep it running with the lid closed"
+  desc "Turn off your Mac's built-in display without sleeping and keep running with the lid closed"
   homepage "https://github.com/Hoodas101/lidkeep"
 
   livecheck do
