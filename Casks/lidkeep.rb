@@ -1,6 +1,6 @@
 cask "lidkeep" do
-  version "2.3.0"
-  sha256 "1a2a841c89bdf278d0015a4b512be80ef1eef8f887c923642ab3499686cef9e0"
+  version "2.3.1"
+  sha256 "f367d78e2af80f0ee53bdea16365d7e06990a69c4b8151ac5763a921780dded9"
 
   url "https://github.com/Hoodas101/lidkeep/releases/download/v#{version}/LidKeep-#{version}.dmg"
   name "LidKeep"
